@@ -1,27 +1,60 @@
 # Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
 *.egg-info/
-.venv/
-venv/
 dist/
 build/
+*.egg
+
+# Виртуальное окружение
+venv/
+venv311/
+env/
+.venv/
+
+# PyInstaller
+*.manifest
 *.spec.bak
 
 # IDE
 .vscode/
 .idea/
 *.swp
+*.swo
+*~
 
 # OS
 .DS_Store
 Thumbs.db
+desktop.ini
 
-# Models (скачиваются отдельно)
-*.pt
-*.pth
-models/
+# Данные приложения
+.cloak_doc/
+app_state.db
+*.db
 
-# Logs
+# Модели EasyOCR (скачиваются автоматически, ~100 МБ)
+EasyOCR/
+~/.EasyOCR/
+
+# Логи и временные файлы
 *.log
-logs/
+*.tmp
+*.temp
+
+# Результаты обработки
+*_cloaked.*
+samples/*_cloaked.*
+
+# Тестовые артефакты
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Секреты (если появятся)
+.env
+.env.local
+*.pem
+*.key
